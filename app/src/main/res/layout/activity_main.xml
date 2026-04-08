@@ -8,7 +8,10 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center_horizontal"
-    android:padding="24dp"
+    android:paddingTop="32dp"
+    android:paddingBottom="32dp"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
     android:background="#15151e"
     tools:ignore="HardcodedText,RtlSymmetry">
 
