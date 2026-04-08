@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#15151e"
+    tools:ignore="HardcodedText,RtlSymmetry">
+
+    <ImageView
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_marginBottom="24dp"
+        android:src="@drawable/baseline_local_gas_station_24"
+        android:padding="16dp"
+        android:background="@drawable/bg_icon_red"
+        android:contentDescription="@null"
+        app:tint="#FFFFFF" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GASOLINE PRICE"
+        android:textColor="#eeeeee"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="8dp"
+        tools:ignore="HardcodedText" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:background="@drawable/bg_input"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$ "
+            android:textColor="#AAAAAA"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etGasolinePrice"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAutofill="no"
+            android:hint="0.00"
+            android:textStyle="bold"
+            android:inputType="numberDecimal"
+            android:textColor="#eeeeee"
+            android:textColorHint="#8f8f8f"
+            android:textSize="16sp"
+            android:background="@null"
+            android:paddingStart="4dp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ALCOHOL PRICE"
+        android:textColor="#eeeeee"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:background="@drawable/bg_input"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$ "
+            android:textColor="#AAAAAA"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etAlcoholPrice"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="0.00"
+            android:importantForAutofill="no"
+            android:inputType="numberDecimal"
+            android:textStyle="bold"
+            android:textColor="#eeeeee"
+            android:textColorHint="#8f8f8f"
+            android:textSize="16sp"
+            android:background="@null"
+            android:paddingStart="4dp" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="CALCULATE"
+        android:textColor="#f8f8f8"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:backgroundTint="#f20024"
+        app:cornerRadius="8dp"
+        android:layout_marginBottom="16dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+    <LinearLayout
+        android:id="@+id/cardResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp"
+        android:background="@drawable/bg_result_card"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Best option:"
+            style="@style/TextMedium"
+            android:textColor="#8f8f8f"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fill up with Gasoline"
+            android:textColor="#f20024"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvRatio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ratio: 0% (> 70% = Gasoline is better)"
+            android:textColor="#8f8f8f"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>

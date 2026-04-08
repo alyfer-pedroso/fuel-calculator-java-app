@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.Fuel" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#f20024</item>
+        <item name="colorPrimaryVariant">#B71C1C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="fontFamily">@font/geist</item>
+        <item name="android:fontFamily">@font/geist</item>
+    </style>
+
+    <style name="TextMedium">
+        <item name="android:fontFamily">@font/geist_medium</item>
+    </style>
+</resources>
